@@ -14,6 +14,7 @@ dependencies = [
     "langchain-core>=1.8.5",
     "langchain-openai>=1.8.5",
     "langgraph>=1.2.24",
+    "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
 ]
 
