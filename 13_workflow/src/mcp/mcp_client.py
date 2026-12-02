@@ -15,6 +15,14 @@ async def main():
             tools = await session.list_tools()
             print(tools)
 
+            # 도구 호출
+            tool_res = await session.call_tool(
+                "calculate_student_discount",
+                arguments={"price": 60000, "discount_rate": 0.25}
+            )
+
+            print("== 호출 결과 ==")
+            print(tool_res)
 
 if __name__ == "__main__":
     asyncio.run(main())
