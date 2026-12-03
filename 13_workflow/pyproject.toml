@@ -16,6 +16,8 @@ dependencies = [
     "langchain-core>=1.8.5",
     "langchain-openai>=1.8.5",
     "langgraph>=1.2.24",
+    "langgraph-checkpoint-postgres>=3.2.1",
+    "psycopg[binary,pool]>=3.3.9",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
 ]
