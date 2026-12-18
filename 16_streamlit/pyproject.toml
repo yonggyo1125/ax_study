@@ -1,0 +1,20 @@
+[project]
+name = "16-streamlit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yonggyo1125", email = "yonggyo00@kakao.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+16-streamlit = "16_streamlit:main"
+
+[build-system]
+requires = ["uv_build>=0.12.2,<0.13.0"]
+build-backend = "uv_build"
