@@ -15,15 +15,23 @@ import streamlit as st
 #     progress_bar.progress(percent)
 
 # 세부 작업 내역을 펼쳐서 확인할 수 있는 상태 상자 - st.status
-with st.status("설치를 진행하고 있습니다...", expanded=True) as status:
-    st.write("1단계 설치...")
-    time.sleep(1)
+# with st.status("설치를 진행하고 있습니다...", expanded=True) as status:
+#     st.write("1단계 설치...")
+#     time.sleep(1)
 
-    st.write("2단계 설치...")
-    time.sleep(1)
+#     st.write("2단계 설치...")
+#     time.sleep(1)
 
-    st.write("3단계 설치...")
-    time.sleep(1)
+#     st.write("3단계 설치...")
+#     time.sleep(1)
 
-    status.update(label="설치가 완료되었습니다.", state="complete", expanded=False)
+#     status.update(label="설치가 완료되었습니다.", state="complete", expanded=False)
 
+
+# st.toast("설치 완료!")
+
+if st.button("st.balloons()"):
+    st.balloons()
+
+if st.button("st.snow()"):
+    st.snow()
