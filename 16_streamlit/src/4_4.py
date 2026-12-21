@@ -25,5 +25,5 @@ with st.status("설치를 진행하고 있습니다...", expanded=True) as statu
     st.write("3단계 설치...")
     time.sleep(1)
 
-    status.update(label="설치가 완료되었습니다.", status="complete", expanded=False)
+    status.update(label="설치가 완료되었습니다.", state="complete", expanded=False)
 
