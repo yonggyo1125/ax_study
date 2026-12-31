@@ -1,0 +1,21 @@
+
+[project]
+name = "chapter01"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "yonggyo1981", email = "yonggyo00@kakao.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.1",
+    "langchain-openai>=1.8.11",
+    "langfuse>=4.0.0,<5.0.0",
+    "langgraph>=1.3.6",
+    "python-dotenv>=1.2.5",
+]
+
+[tool.uv]
+package = false
